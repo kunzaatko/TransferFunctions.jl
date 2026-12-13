@@ -21,7 +21,7 @@ root-dir := justfile_directory()
 test:
     julia --project -e "using Pkg; Pkg.test()"
 
-[doc("Fix the doctests that are failing")]
+[doc("Fix the doctests that are failing (must be run with the `pre` julia version for which it is tested in the CI)")]
 [group("test")]
 [script("fish")]
 [working-directory(root-dir)]

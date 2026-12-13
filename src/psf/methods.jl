@@ -132,7 +132,7 @@ Generate a PSF array size `wh` for the model `tf` with  the pixel size `Δ`.
 julia> tf = AiryDisc{2}(λ=488u"nm", NA=1.4);
 
 julia> A_psf = psf(tf, 61u"nm", (-3:3, -3:3))
-7×7 SampledArray{Float64, Quantity{Int64, 𝐋, Unitful.FreeUnits{(nm,), 𝐋, nothing}}, 2, OffsetArrays.OffsetMatrix{Float64, Matrix{Float64}}, (61 nm, 61 nm)} with indices -3:3×-3:3:
+7×7 SpatialMatrix{Float64, OffsetArrays.OffsetMatrix{Float64, Matrix{Float64}}, Quantity{Int64, 𝐋, Unitful.FreeUnits{(nm,), 𝐋, nothing}}, (61 nm, 61 nm)} with indices -3:3×-3:3:
  0.00154644   7.98472e-5  0.000815467  0.00205246  0.000815467  7.98472e-5  0.00154644
  7.98472e-5   0.00416274  0.0194095    0.0291836   0.0194095    0.00416274  7.98472e-5
  0.000815467  0.0194095   0.0602568    0.0836632   0.0602568    0.0194095   0.000815467
