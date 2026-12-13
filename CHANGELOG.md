@@ -1,5 +1,56 @@
 # Changelog
 
+## [0.9.0] - 2026-12-13
+
+### 🐛 Bug Fixes
+
+- *(release)* Sign annotated release tags by @kunzaatko
+
+- *(test)* Allow doctests only on Julia 1.13 by @kunzaatko
+
+- *(test)* Simplify doctest skip condition by @kunzaatko
+
+- *(test)* Enable doctests in CI by @kunzaatko
+
+- *(test)* Skip doctests outside full runs on Julia 1.13 by @kunzaatko
+
+- *(fft)* Promote image values before FFT planning by @kunzaatko
+
+- *(test)* Allow doctests on Julia 1.13 and newer by @kunzaatko
+
+- *(otf)* [**breaking**] Correct circular pupil cutoff for immersion media by @kunzaatko
+
+
+### 💼 Other
+
+- *(test)* Declare Logging test dependency by @kunzaatko
+
+- *(test)* Declare Makie test dependency by @kunzaatko
+
+- *(docs)* Remove unused Makie dependencies by @kunzaatko
+
+
+### 🎨 Styling
+
+- Organise imports across source modules by @kunzaatko
+
+
+### 🧪 Testing
+
+- *(doctests)* Add standalone doctest fix recipe by @kunzaatko
+
+- *(doctests)* Gate doctests to Julia 1.13 by @kunzaatko
+
+
+### ⚙️ Miscellaneous Tasks
+
+- Remove repository diagram generation from changelog workflow by @kunzaatko
+
+- *(release)* Rename changelog workflow and remove TagBot by @kunzaatko
+
+- Run Julia tests under xvfb on Linux by @kunzaatko
+
+
 ## [0.8.0] - 2026-10-16
 
 ### 🚀 Features
