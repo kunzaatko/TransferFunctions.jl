@@ -7,7 +7,7 @@ A = ones(1024, 1024)
     # FIX: @test OTFArray(ones(3, 3), 32u"nm") isa OTFArray{<:Real}
     # FIX: @test OTFArray(ones(3, 3, 3), 32u"nm") isa OTFArray{<:Real,3}
 
-    # FIX: tf = CircularPupilOTF(488u"nm", 1.4, 1.0, 0.3)
+    # FIX: tf = CircularPupilOTF(488u"nm", 1.4, 0.3)
     # FIX: otf_array = otf(tf, 64u"nm", (512, 512))
     # FIX: tf_1 = OTFArray(otf_array, 64u"nm", (2, 3))
 
@@ -31,7 +31,7 @@ A = ones(1024, 1024)
 end
 
 @testset "OTF models" begin
-    @testset "$tf" for tf in [CircularPupilOTF(488u"nm", 1.4, 1.0, 0.3)]
+    @testset "$tf" for tf in [CircularPupilOTF(488u"nm", 1.4, 0.3)]
         @testset "`OpticalTransferFunction` interface" begin
             @test attenuation(tf, 1 // 250u"nm", 1 // 200u"nm") isa AbstractFloat
             @test attenuation(tf, 250.0u"nm^-1", 200.0u"nm^-1") isa AbstractFloat
@@ -66,7 +66,7 @@ end
 end
 
 @testset "Sampled OTF" begin
-    tf = CircularPupilOTF(488u"nm", 1.4, 1.0, 0.3)
+    tf = CircularPupilOTF(488u"nm", 1.4, 0.3)
     s_img = SpatialArray(A, 32u"nm")
 
     ## Methods - Array generation
@@ -98,4 +98,25 @@ end
 
     ## Non-methods - Array generation
     @test_throws MethodError otf(tf, 64u"nm", (512.1, 512.4))
+end
+
+@testset "CircularPupilOTF refractive index convention" begin
+    λ, NA, n = 525u"nm", 1.4, 1.518
+    vac = CircularPupilOTF(; λ_vac=λ, NA, curvature=0.3)
+    med = CircularPupilOTF(; λ_med=λ / n, n, NA, curvature=0.3)
+
+    # The labelled NA already contains the medium: kc = 2 NA / λ_vac = 2 NA / (n λ_med).
+    @test cutoff(vac) ≈ 2NA / λ
+    @test cutoff(med) ≈ cutoff(vac)
+    @test cutoff(CircularPupilOTF(λ, NA, 0.3)) ≈ cutoff(vac)
+    @test cutoff(vac, 0.1) ≈ cutoff(med, 0.1)
+    @test attenuation(vac, cutoff(vac)) == 0
+    @test attenuation(vac, 0.0u"nm^-1") ≈ 1
+
+    @test_throws ArgumentError CircularPupilOTF(; NA, curvature=0.3)
+    @test_throws ArgumentError CircularPupilOTF(; λ_vac=λ, λ_med=λ / n, NA, curvature=0.3)
+    @test_throws ArgumentError CircularPupilOTF(; λ_vac=λ, n, NA, curvature=0.3)
+    @test_throws ArgumentError CircularPupilOTF(; λ_med=λ / n, NA, curvature=0.3)
+    @test_throws DomainError CircularPupilOTF(; λ_med=λ / n, n, NA=1.6, curvature=0.3) # NA > n
+    @test_throws DomainError CircularPupilOTF(; λ_med=-λ, n, NA, curvature=0.3)
 end
