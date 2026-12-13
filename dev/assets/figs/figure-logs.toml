@@ -1,11 +1,14 @@
 [apodization_blackman]
-backends = {Svg = "CairoMakie"}
+backends = {Svg = {backend = "CairoMakie", digest = "d2ce532fb4c1f68cd56e17a3d0f3d3eca4fb315062b58d2d5d7af73ceea81fb8", reused = false}}
 cwd = "/home/runner/work/TransferFunctions.jl/TransferFunctions.jl/docs/build/pages"
-exportduration = {Svg = 16.6}
+exportduration = {Svg = 12.6}
 formats = ["Svg"]
-modified = {date = 2026-10-18, time = 18:14:41.659}
+modified = {date = 2026-12-13, time = 22:51:58.926}
+reused = false
 
     [apodization_blackman.figure]
+    code_source = "provided"
+    digest = "03a7297dbbbe0a33eafc06d4a8acf01b2b7a67d9e93e063056d5f91b73795a4c"
     kwargs = {}
     nargs = 0
     nkwargs = 0
@@ -15,13 +18,16 @@ modified = {date = 2026-10-18, time = 18:14:41.659}
     final = "w×h: 25.0 cm × 15.45 cm [h/w: 2/(√5 + 1)]"
 
 [apodization_connes]
-backends = {Svg = "CairoMakie"}
+backends = {Svg = {backend = "CairoMakie", digest = "3da85d3f44f9bc6ee5fa64cb9fe6c2ac978bb18471a54dbaaf9d319a02cecbf8", reused = false}}
 cwd = "/home/runner/work/TransferFunctions.jl/TransferFunctions.jl/docs/build/pages"
-exportduration = {Svg = 0.261}
+exportduration = {Svg = 0.266}
 formats = ["Svg"]
-modified = {date = 2026-10-18, time = 18:14:42.597}
+modified = {date = 2026-12-13, time = 22:52:12.424}
+reused = false
 
     [apodization_connes.figure]
+    code_source = "provided"
+    digest = "630d63d5e31b2bd945398d406b008d2b3a8532bbd07723c7a7a15a411229de64"
     kwargs = {}
     nargs = 0
     nkwargs = 0
@@ -31,13 +37,16 @@ modified = {date = 2026-10-18, time = 18:14:42.597}
     final = "w×h: 25.0 cm × 15.45 cm [h/w: 2/(√5 + 1)]"
 
 [apodization_cosine]
-backends = {Svg = "CairoMakie"}
+backends = {Svg = {backend = "CairoMakie", digest = "071a056361b3741c59b0403c64f72c0ef23a64b603bbe8540371d74a53eb0fd5", reused = false}}
 cwd = "/home/runner/work/TransferFunctions.jl/TransferFunctions.jl/docs/build/pages"
-exportduration = {Svg = 0.248}
+exportduration = {Svg = 0.253}
 formats = ["Svg"]
-modified = {date = 2026-10-18, time = 18:14:42.890}
+modified = {date = 2026-12-13, time = 22:52:12.740}
+reused = false
 
     [apodization_cosine.figure]
+    code_source = "provided"
+    digest = "581e7bf159f187e10c212ce3875c9cd0fbec810405608b47fd5057226c57ce89"
     kwargs = {}
     nargs = 0
     nkwargs = 0
@@ -47,13 +56,16 @@ modified = {date = 2026-10-18, time = 18:14:42.890}
     final = "w×h: 25.0 cm × 15.45 cm [h/w: 2/(√5 + 1)]"
 
 [apodization_flat_top]
-backends = {Svg = "CairoMakie"}
+backends = {Svg = {backend = "CairoMakie", digest = "0d37c5ef1609d9f65abf94317688b60b3b432c4b4e0ff1807bd521eba674c499", reused = false}}
 cwd = "/home/runner/work/TransferFunctions.jl/TransferFunctions.jl/docs/build/pages"
-exportduration = {Svg = 0.281}
+exportduration = {Svg = 0.304}
 formats = ["Svg"]
-modified = {date = 2026-10-18, time = 18:14:44.759}
+modified = {date = 2026-12-13, time = 22:52:14.631}
+reused = false
 
     [apodization_flat_top.figure]
+    code_source = "provided"
+    digest = "3e2d39fcbc4752bcd24feb753adfb8908e5aafdbed7c7fb36469f5149cdd844c"
     kwargs = {}
     nargs = 0
     nkwargs = 0
@@ -63,13 +75,16 @@ modified = {date = 2026-10-18, time = 18:14:44.759}
     final = "w×h: 25.0 cm × 15.45 cm [h/w: 2/(√5 + 1)]"
 
 [apodization_gaussian]
-backends = {Svg = "CairoMakie"}
+backends = {Svg = {backend = "CairoMakie", digest = "866e50cefaece7a41eb2706ff6d9c3a46f065659f3f925d8b53980b5785bd818", reused = false}}
 cwd = "/home/runner/work/TransferFunctions.jl/TransferFunctions.jl/docs/build/pages"
-exportduration = {Svg = 0.306}
+exportduration = {Svg = 0.25}
 formats = ["Svg"]
-modified = {date = 2026-10-18, time = 18:14:43.208}
+modified = {date = 2026-12-13, time = 22:52:13.006}
+reused = false
 
     [apodization_gaussian.figure]
+    code_source = "provided"
+    digest = "fb95a58cde39a5d4a29b25f71fcab24768c40024c4040698b1626051d9ea9d43"
     kwargs = {}
     nargs = 0
     nkwargs = 0
@@ -79,13 +94,16 @@ modified = {date = 2026-10-18, time = 18:14:43.208}
     final = "w×h: 25.0 cm × 15.45 cm [h/w: 2/(√5 + 1)]"
 
 [apodization_hamming]
-backends = {Svg = "CairoMakie"}
+backends = {Svg = {backend = "CairoMakie", digest = "9275579f1ec5c7f5ec8c2bd60c498a3c35d222d2de3128e70e51dc09621b513d", reused = false}}
 cwd = "/home/runner/work/TransferFunctions.jl/TransferFunctions.jl/docs/build/pages"
-exportduration = {Svg = 0.288}
+exportduration = {Svg = 0.312}
 formats = ["Svg"]
-modified = {date = 2026-10-18, time = 18:14:43.607}
+modified = {date = 2026-12-13, time = 22:52:13.303}
+reused = false
 
     [apodization_hamming.figure]
+    code_source = "provided"
+    digest = "8ee96cec78e145c827fdd05dacb764dfbf9f21a252df9ca5dddc26e5e0231ad5"
     kwargs = {}
     nargs = 0
     nkwargs = 0
@@ -95,13 +113,16 @@ modified = {date = 2026-10-18, time = 18:14:43.607}
     final = "w×h: 25.0 cm × 15.45 cm [h/w: 2/(√5 + 1)]"
 
 [apodization_hann]
-backends = {Svg = "CairoMakie"}
+backends = {Svg = {backend = "CairoMakie", digest = "f1a6048a8776a7dd4303afebd41c4f71c6f177a3e15bf22d9b7f04add0eaba3f", reused = false}}
 cwd = "/home/runner/work/TransferFunctions.jl/TransferFunctions.jl/docs/build/pages"
-exportduration = {Svg = 0.313}
+exportduration = {Svg = 0.24}
 formats = ["Svg"]
-modified = {date = 2026-10-18, time = 18:14:45.077}
+modified = {date = 2026-12-13, time = 22:52:14.941}
+reused = false
 
     [apodization_hann.figure]
+    code_source = "provided"
+    digest = "4e37bfee834fe9805810858b6be89a461a91dcbbda91bd3a4044993a69b0c8c5"
     kwargs = {}
     nargs = 0
     nkwargs = 0
@@ -111,13 +132,16 @@ modified = {date = 2026-10-18, time = 18:14:45.077}
     final = "w×h: 25.0 cm × 15.45 cm [h/w: 2/(√5 + 1)]"
 
 [apodization_nuttall]
-backends = {Svg = "CairoMakie"}
+backends = {Svg = {backend = "CairoMakie", digest = "2023ad807bd3482ae99ee74344945112d4cec46ecb03975d5809d5123f95568f", reused = false}}
 cwd = "/home/runner/work/TransferFunctions.jl/TransferFunctions.jl/docs/build/pages"
-exportduration = {Svg = 0.252}
+exportduration = {Svg = 0.257}
 formats = ["Svg"]
-modified = {date = 2026-10-18, time = 18:14:44.436}
+modified = {date = 2026-12-13, time = 22:52:14.330}
+reused = false
 
     [apodization_nuttall.figure]
+    code_source = "provided"
+    digest = "3c967ae7659eb70974599fc372e848aaf341310fcf7b590d46fae0fb2efe5c44"
     kwargs = {}
     nargs = 0
     nkwargs = 0
@@ -127,13 +151,16 @@ modified = {date = 2026-10-18, time = 18:14:44.436}
     final = "w×h: 25.0 cm × 15.45 cm [h/w: 2/(√5 + 1)]"
 
 [apodization_triangular]
-backends = {Svg = "CairoMakie"}
+backends = {Svg = {backend = "CairoMakie", digest = "f0bc34363201948d9d0826d183bbcdc50f1d617e0c0f5a0f49c8930a885c9076", reused = false}}
 cwd = "/home/runner/work/TransferFunctions.jl/TransferFunctions.jl/docs/build/pages"
-exportduration = {Svg = 0.248}
+exportduration = {Svg = 0.309}
 formats = ["Svg"]
-modified = {date = 2026-10-18, time = 18:14:44.142}
+modified = {date = 2026-12-13, time = 22:52:13.901}
+reused = false
 
     [apodization_triangular.figure]
+    code_source = "provided"
+    digest = "e251153ab5e74454af74deca2384ad1f541bb6363142d99f077ba137c085f7ed"
     kwargs = {}
     nargs = 0
     nkwargs = 0
@@ -143,13 +170,16 @@ modified = {date = 2026-10-18, time = 18:14:44.142}
     final = "w×h: 25.0 cm × 15.45 cm [h/w: 2/(√5 + 1)]"
 
 [apodization_welch]
-backends = {Svg = "CairoMakie"}
+backends = {Svg = {backend = "CairoMakie", digest = "d513f8f7c815e6b357557ffbf052c92ce9c969369b8cd6beff6ea3bc56240173", reused = false}}
 cwd = "/home/runner/work/TransferFunctions.jl/TransferFunctions.jl/docs/build/pages"
-exportduration = {Svg = 0.251}
+exportduration = {Svg = 0.248}
 formats = ["Svg"]
-modified = {date = 2026-10-18, time = 18:14:43.863}
+modified = {date = 2026-12-13, time = 22:52:13.623}
+reused = false
 
     [apodization_welch.figure]
+    code_source = "provided"
+    digest = "99f0257989b5f37dcf0ae4c3df600aaf050f6f40121076e2d878cd2c3d1f9368"
     kwargs = {}
     nargs = 0
     nkwargs = 0
@@ -159,13 +189,16 @@ modified = {date = 2026-10-18, time = 18:14:43.863}
     final = "w×h: 25.0 cm × 15.45 cm [h/w: 2/(√5 + 1)]"
 
 [border_arrays_mosaic]
-backends = {Png = "CairoMakie"}
+backends = {Png = {backend = "CairoMakie", digest = "8ff6862eb483b76a2745b4075651b5e3cf2f99419c64070d2ae8c448accb6cb5", reused = false}}
 cwd = "/home/runner/work/TransferFunctions.jl/TransferFunctions.jl/docs/build/pages/arrays"
-exportduration = {Png = 1.43}
+exportduration = {Png = 1.56}
 formats = ["Png"]
-modified = {date = 2026-10-18, time = 18:15:04.125}
+modified = {date = 2026-12-13, time = 22:52:29.410}
+reused = false
 
     [border_arrays_mosaic.figure]
+    code_source = "provided"
+    digest = "c9a470f96c734b0ea5163bfb43a54137594840c077fa1ad52274c15149887ad1"
     kwargs = {}
     nargs = 0
     nkwargs = 0
@@ -175,13 +208,16 @@ modified = {date = 2026-10-18, time = 18:15:04.125}
     final = "w×h: 25.0 cm × 15.45 cm [h/w: 2/(√5 + 1)]"
 
 [circulant_tensors]
-backends = {Png = "CairoMakie"}
+backends = {Png = {backend = "CairoMakie", digest = "d6fcfe22d20ea124d3d11a434578f2e0391dc9c4f6c17a6e949d642a9984ad49", reused = false}}
 cwd = "/home/runner/work/TransferFunctions.jl/TransferFunctions.jl/docs/build/pages/arrays"
-exportduration = {Png = 1.98}
+exportduration = {Png = 9.1}
 formats = ["Png"]
-modified = {date = 2026-10-18, time = 18:15:16.229}
+modified = {date = 2026-12-13, time = 22:52:42.086}
+reused = false
 
     [circulant_tensors.figure]
+    code_source = "provided"
+    digest = "6c5f8720afd0478c4cb0c00c2491c66c0a1e1adc4b9d32f9de0ae799b391b81e"
     kwargs = {}
     nargs = 0
     nkwargs = 0
@@ -191,13 +227,16 @@ modified = {date = 2026-10-18, time = 18:15:16.229}
     final = "w×h: 25.0 cm × 15.45 cm [h/w: 2/(√5 + 1)]"
 
 [circulant_tensors_patches]
-backends = {Png = "CairoMakie"}
+backends = {Png = {backend = "CairoMakie", digest = "b1cc5f268919d4e8d8ccbb07a8a207f5bbb1860db6c00e6a663916b72a679355", reused = false}}
 cwd = "/home/runner/work/TransferFunctions.jl/TransferFunctions.jl/docs/build/pages/arrays"
-exportduration = {Png = 0.545}
+exportduration = {Png = 0.619}
 formats = ["Png"]
-modified = {date = 2026-10-18, time = 18:15:16.961}
+modified = {date = 2026-12-13, time = 22:52:51.494}
+reused = false
 
     [circulant_tensors_patches.figure]
+    code_source = "provided"
+    digest = "885e305b948d7b78e29260c1832d194adc50923a3adb9124c3a0e435c9b49976"
     kwargs = {}
     nargs = 0
     nkwargs = 0
@@ -207,13 +246,16 @@ modified = {date = 2026-10-18, time = 18:15:16.961}
     final = "w×h: 25.0 cm × 15.45 cm [h/w: 2/(√5 + 1)]"
 
 [fill]
-backends = {Png = "CairoMakie"}
+backends = {Png = {backend = "CairoMakie", digest = "89fad4a7dec11d3f67fe54290aa1282c5c03265af7d5e7a8fd13824b8d045a37", reused = false}}
 cwd = "/home/runner/work/TransferFunctions.jl/TransferFunctions.jl/docs/build/pages/arrays"
-exportduration = {Png = 12.8}
+exportduration = {Png = 9.32}
 formats = ["Png"]
-modified = {date = 2026-10-18, time = 18:15:02.311}
+modified = {date = 2026-12-13, time = 22:52:19.741}
+reused = false
 
     [fill.figure]
+    code_source = "provided"
+    digest = "9ae779864dafc7134c1932a80c75a813bafb96e39a70a2ba46a7bf7287aaecb4"
     kwargs = {}
     nargs = 0
     nkwargs = 0
@@ -223,13 +265,16 @@ modified = {date = 2026-10-18, time = 18:15:02.311}
     final = "w×h: 25.0 cm × 15.45 cm [h/w: 2/(√5 + 1)]"
 
 [filtering_matrix]
-backends = {Png = "CairoMakie"}
+backends = {Png = {backend = "CairoMakie", digest = "8f2730f0215c2fb5ab9ac5ba2343c3e2df7cf7f08e724cfcd21db1389772a2f4", reused = false}}
 cwd = "/home/runner/work/TransferFunctions.jl/TransferFunctions.jl/docs/build/pages/arrays"
-exportduration = {Png = 0.126}
+exportduration = {Png = 0.13}
 formats = ["Png"]
-modified = {date = 2026-10-18, time = 18:15:18.213}
+modified = {date = 2026-12-13, time = 22:52:53.324}
+reused = false
 
     [filtering_matrix.figure]
+    code_source = "provided"
+    digest = "852a75f24a4959fd0dc0080522d758482838f0a95be160aeea23d2032808d158"
     kwargs = {}
     nargs = 0
     nkwargs = 0
@@ -239,13 +284,16 @@ modified = {date = 2026-10-18, time = 18:15:18.213}
     final = "w×h: 25.0 cm × 15.45 cm [h/w: 2/(√5 + 1)]"
 
 [filtering_matrix_column]
-backends = {Png = "CairoMakie"}
+backends = {Png = {backend = "CairoMakie", digest = "74380799831082ea0b8c643b43560298d593286e3ba1508547abfe6ea278be78", reused = false}}
 cwd = "/home/runner/work/TransferFunctions.jl/TransferFunctions.jl/docs/build/pages/arrays"
-exportduration = {Png = 1.72}
+exportduration = {Png = 1.48}
 formats = ["Png"]
-modified = {date = 2026-10-18, time = 18:15:22.079}
+modified = {date = 2026-12-13, time = 22:52:55.252}
+reused = false
 
     [filtering_matrix_column.figure]
+    code_source = "provided"
+    digest = "12ab05ef938dbb793ab3b197032486cd004aa7db55b9b2f0c1048eac70e877e1"
     kwargs = {}
     nargs = 0
     nkwargs = 0
@@ -255,13 +303,16 @@ modified = {date = 2026-10-18, time = 18:15:22.079}
     final = "w×h: 25.0 cm × 15.45 cm [h/w: 2/(√5 + 1)]"
 
 [filtering_matrix_small]
-backends = {Png = "CairoMakie"}
+backends = {Png = {backend = "CairoMakie", digest = "bbe79fdfa65a1bd380affee6a88bd144d98404feb45e21898df74dd538a901d5", reused = false}}
 cwd = "/home/runner/work/TransferFunctions.jl/TransferFunctions.jl/docs/build/pages/arrays"
-exportduration = {Png = 1.65}
+exportduration = {Png = 1.42}
 formats = ["Png"]
-modified = {date = 2026-10-18, time = 18:15:20.267}
+modified = {date = 2026-12-13, time = 22:52:53.732}
+reused = false
 
     [filtering_matrix_small.figure]
+    code_source = "provided"
+    digest = "6c8a4928b3409573875a58020abdbb99c9d76b6e91c13df6fd215160a9b5b779"
     kwargs = {}
     nargs = 0
     nkwargs = 0
@@ -271,13 +322,16 @@ modified = {date = 2026-10-18, time = 18:15:20.267}
     final = "w×h: 25.0 cm × 15.45 cm [h/w: 2/(√5 + 1)]"
 
 [reflected_arrays]
-backends = {Png = "CairoMakie"}
+backends = {Png = {backend = "CairoMakie", digest = "2433da0fedab34cffcbe1f9136f534779a8b463df319c686722aa8d3e9c8c4db", reused = false}}
 cwd = "/home/runner/work/TransferFunctions.jl/TransferFunctions.jl/docs/build/pages/arrays"
-exportduration = {Png = 0.346}
+exportduration = {Png = 0.413}
 formats = ["Png"]
-modified = {date = 2026-10-18, time = 18:15:22.478}
+modified = {date = 2026-12-13, time = 22:52:56.828}
+reused = false
 
     [reflected_arrays.figure]
+    code_source = "provided"
+    digest = "65736209472e4392448a499377ef3daab800790a5ea2eecdfc308a1408f0f8c4"
     kwargs = {}
     nargs = 0
     nkwargs = 0
@@ -287,13 +341,16 @@ modified = {date = 2026-10-18, time = 18:15:22.478}
     final = "w×h: 25.0 cm × 15.45 cm [h/w: 2/(√5 + 1)]"
 
 [sampled_arrays]
-backends = {Png = "CairoMakie"}
+backends = {Png = {backend = "CairoMakie", digest = "03e7d4b59d41e2e29c4398dcef68f4a17eb03a4910ac79c63d4fbb1bb09d37ac", reused = false}}
 cwd = "/home/runner/work/TransferFunctions.jl/TransferFunctions.jl/docs/build/pages/arrays"
-exportduration = {Png = 6.58}
+exportduration = {Png = 4.23}
 formats = ["Png"]
-modified = {date = 2026-10-18, time = 18:15:29.118}
+modified = {date = 2026-12-13, time = 22:52:57.303}
+reused = false
 
     [sampled_arrays.figure]
+    code_source = "provided"
+    digest = "332e084ada6b779e7bcc9bd8aabb4b03defae359a9c554da7a9031548428b878"
     kwargs = {}
     nargs = 0
     nkwargs = 0
@@ -303,13 +360,16 @@ modified = {date = 2026-10-18, time = 18:15:29.118}
     final = "w×h: 25.0 cm × 15.45 cm [h/w: 2/(√5 + 1)]"
 
 [synthetic_data_beads]
-backends = {Pdf = "CairoMakie", Svg = "CairoMakie"}
+backends = {Pdf = {backend = "CairoMakie", digest = "5972d34c92832683b3c681eece4384cfa4af6ab3de2a11e17ebf9fb1820d1ca2", reused = false}, Svg = {backend = "CairoMakie", digest = "04ff413ac3fae3788bbaad03403ecd4c243bf121aa0d8139cab53e318f1cf3ac", reused = false}}
 cwd = "/home/runner/work/TransferFunctions.jl/TransferFunctions.jl/docs/build/pages"
-exportduration = {Pdf = 1.0, Svg = 2.22, total = 3.22}
+exportduration = {Pdf = 0.856, Svg = 1.78, total = 2.64}
 formats = ["Svg", "Pdf"]
-modified = {date = 2026-10-18, time = 18:15:35.176}
+modified = {date = 2026-12-13, time = 22:53:06.300}
+reused = false
 
     [synthetic_data_beads.figure]
+    code_source = "provided"
+    digest = "1315d14de18a245d582a931db694db48432940d2a81b5a23dfbaa1eca0aae5b3"
     kwargs = {}
     nargs = 0
     nkwargs = 0
@@ -319,13 +379,16 @@ modified = {date = 2026-10-18, time = 18:15:35.176}
     final = "w×h: 25.0 cm × 15.45 cm [h/w: 2/(√5 + 1)]"
 
 [tapered_arrays_hann]
-backends = {Png = "CairoMakie"}
+backends = {Png = {backend = "CairoMakie", digest = "ac8dad6670cc0f0048b453f5c00796c7a261fcc2442424546d3edc2f007040dc", reused = false}}
 cwd = "/home/runner/work/TransferFunctions.jl/TransferFunctions.jl/docs/build/pages/arrays"
-exportduration = {Png = 0.286}
+exportduration = {Png = 0.308}
 formats = ["Png"]
-modified = {date = 2026-10-18, time = 18:15:30.066}
+modified = {date = 2026-12-13, time = 22:53:02.199}
+reused = false
 
     [tapered_arrays_hann.figure]
+    code_source = "provided"
+    digest = "ef86fed148f5ba6de7fb1a18aa486ca367c2e343dda790be584432b5387f02b0"
     kwargs = {}
     nargs = 0
     nkwargs = 0
@@ -335,13 +398,16 @@ modified = {date = 2026-10-18, time = 18:15:30.066}
     final = "w×h: 25.0 cm × 15.45 cm [h/w: 2/(√5 + 1)]"
 
 [tapered_arrays_mosaic]
-backends = {Png = "CairoMakie"}
+backends = {Png = {backend = "CairoMakie", digest = "d941dc931ea6cdc78aeba964698d11fcba571460f507b6c901606cb4e80cd40d", reused = false}}
 cwd = "/home/runner/work/TransferFunctions.jl/TransferFunctions.jl/docs/build/pages/arrays"
-exportduration = {Png = 0.396}
+exportduration = {Png = 0.409}
 formats = ["Png"]
-modified = {date = 2026-10-18, time = 18:15:29.759}
+modified = {date = 2026-12-13, time = 22:53:01.770}
+reused = false
 
     [tapered_arrays_mosaic.figure]
+    code_source = "provided"
+    digest = "08e110e02712a0d7d0859c3606a605498ec24359a3ddf22738dae43e867e1e11"
     kwargs = {}
     nargs = 0
     nkwargs = 0
